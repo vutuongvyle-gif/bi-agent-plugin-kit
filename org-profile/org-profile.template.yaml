@@ -1,0 +1,77 @@
+# org-profile.yaml: fill this in ONCE per organisation, before using any agent.
+# Copy to your project root (or ~/.config/agent-plugin-kit/org-profile.yaml).
+# Each agent's /set-up command validates this file and asks for anything missing.
+# Values marked REQUIRED stop the agent until filled in. Everything else has a neutral default.
+
+org:
+  name: ""                     # REQUIRED  e.g. "Acme Retail"
+  short_name: ""               # REQUIRED  used in file and folder names, e.g. "acme"
+  locale: "en-GB"              # language for plain-English replies (en-NZ, en-US, ...)
+  support_contact: ""          # who agents tell users to ask for access
+
+environments:
+  dev: "DEV"                   # name of your non-production environment
+  prod: "PROD"
+  prod_write_policy: "confirm" # confirm | block | allow   (confirm = stop and ask every time)
+  live_change_allowed_users: []   # people allowed to change live items (emails)
+
+governance:
+  recap_before_acting: true
+  retry_limit: 3
+  lessons_repo: ""             # Git URL where team lessons are proposed (optional)
+  lesson_reviewer: ""          # reviewer for proposed lessons
+  telemetry: false
+
+bi:                            # bi-agent
+  working_mode: "local"        # local | git
+  workspace_dev: ""
+  workspace_prod: ""
+  ui_standard:
+    theme_file: "ui/theme.json"      # your report theme (colours, fonts)
+    palette: { primary: "#1F3A5F", secondary: "#2A9D8F", neutral: "#8D99AE" }
+    fonts: { heading: "Segoe UI Semibold", body: "Segoe UI" }
+    kpi_cards_per_row: [3, 6]
+    visuals_per_page: [5, 8]
+  allowed_data_sources: []     # e.g. [warehouse, sharepoint_excel, snowflake]
+  glossary_path: "reference/glossary"
+  legacy_reporting_tool: ""    # e.g. businessobjects (optional)
+
+snowflake:                     # snowflake-de
+  account: ""
+  dev_database: ""
+  prod_database: ""
+  layers: ["raw", "stage", "analytics"]
+  deploy_role: ""              # role used for PROD deployments
+  deployment_workflow: "file-promotion"   # file-promotion | ci-cd | manual
+
+pipeline:                      # pipeline-de
+  adf_dev: ""                  # Azure Data Factory name (dev)
+  adf_prod: ""                 # read-only
+  source_systems: []           # e.g. [oracle_edw, sftp, salesforce]
+  access_check_ttl_hours: 12
+
+fabric:                        # fabric-ops
+  tenant: ""
+  git_repo: ""                 # repo that holds Fabric item definitions
+  prod_branch: "main"
+  dev_branch: "development"
+  never_by_agent: ["drop", "truncate", "delete_item"]   # always done by hand
+
+power_automate:                # power-automate
+  environment: ""              # the single environment the agent may touch
+  non_live_prefixes: ["[Dev]", "[Test]"]
+  confirmation_ttl_minutes: 10
+
+nlq:                           # nlq-model
+  registry_schema: ""          # where the AI data dictionary registry lives
+  document_library: ""         # shared folder for promoted dictionaries
+  analyst_role: ""
+  engineer_role: ""
+
+office:                        # agent-office
+  mode: "ask"                  # on | off | ask
+
+platforms:
+  claude_code: true
+  codex: false
+  antigravity: false

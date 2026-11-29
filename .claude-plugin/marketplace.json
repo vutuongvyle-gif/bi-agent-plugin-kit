@@ -1,0 +1,16 @@
+{
+  "name": "agent-plugin-kit",
+  "owner": { "name": "agent-plugin-kit maintainers" },
+  "metadata": { "description": "A multi-agent data & analytics plugin system for any organisation. Showcase edition: documentation and structure." },
+  "plugins": [
+    { "name": "agent-charter", "source": "./plugins/agent-charter", "description": "Shared behavioural rules and team-lead routing for every agent." },
+    { "name": "bi-agent", "source": "./plugins/bi-agent", "description": "Power BI on Fabric: report workflows, UI standards, data-connection rules, glossary." },
+    { "name": "snowflake-de", "source": "./plugins/snowflake-de", "description": "Snowflake engineering: layering, lineage, dev-first deployment, role checks." },
+    { "name": "pipeline-de", "source": "./plugins/pipeline-de", "description": "Source-to-warehouse pipelines through Azure Data Factory, access-gated." },
+    { "name": "fabric-ops", "source": "./plugins/fabric-ops", "description": "Microsoft Fabric operations: warehouse, lakehouse, KQL, pipelines, gated changes." },
+    { "name": "power-automate", "source": "./plugins/power-automate", "description": "Safe list, explain, change, test and roll back of cloud flows." },
+    { "name": "nlq-model", "source": "./plugins/nlq-model", "description": "Data dictionaries for a natural-language-query semantic model." },
+    { "name": "agent-office", "source": "./plugins/agent-office", "description": "Live 3D view of agents working and handing over tasks." },
+    { "name": "agent-maintainer", "source": "./plugins/agent-maintainer", "description": "Maintainer-only: review agent learnings and draft plugin changes." }
+  ]
+}

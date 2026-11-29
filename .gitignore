@@ -1,0 +1,5 @@
+org-profile.yaml
+*.local.json
+.scai/
+node_modules/
+__pycache__/
