@@ -1,7 +1,7 @@
 {
   "name": "agent-plugin-kit",
   "owner": { "name": "agent-plugin-kit maintainers" },
-  "metadata": { "description": "A multi-agent data & analytics plugin system for any organisation. Showcase edition: documentation and structure." },
+  "metadata": { "description": "A multi-agent data & analytics plugin system for any organisation. Portfolio showcase: documentation and structure only." },
   "plugins": [
     { "name": "agent-charter", "source": "./plugins/agent-charter", "description": "Shared behavioural rules and team-lead routing for every agent." },
     { "name": "bi-agent", "source": "./plugins/bi-agent", "description": "Power BI on Fabric: report workflows, UI standards, data-connection rules, glossary." },

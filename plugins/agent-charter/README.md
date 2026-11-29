@@ -55,4 +55,4 @@ flowchart LR
 ## Where it fits
 The charter sits underneath everything else. See the [system overview](../../README.md#how-the-agents-fit-together).
 
-> **Showcase edition:** this folder documents the plugin and its structure; implementation files are not published.
+> **Documentation only:** this folder contains only this README. The skills, hooks, scripts and reference data are not published because they contain confidential company information.

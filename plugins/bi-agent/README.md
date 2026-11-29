@@ -59,4 +59,4 @@ flowchart TD
 ## Where it fits
 Receives prepared views from [`snowflake-de`](../snowflake-de) / [`fabric-ops`](../fabric-ops), feeds report metadata to [`nlq-model`](../nlq-model).
 
-> **Showcase edition:** this folder documents the plugin and its structure; implementation files are not published.
+> **Documentation only:** this folder contains only this README. The skills, hooks, scripts and reference data are not published because they contain confidential company information.

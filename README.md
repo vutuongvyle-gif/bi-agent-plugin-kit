@@ -1,10 +1,10 @@
-﻿<p align="center"><img src="assets/banner.svg" alt="agent-plugin-kit"></p>
+<p align="center"><img src="assets/banner.svg" alt="agent-plugin-kit"></p>
 
 # agent-plugin-kit
 
 A **multi-agent system for data & analytics teams**, built as a set of independent plugins that share one rulebook, one hand-off contract and one organisation profile. It is organisation-agnostic: everything specific to your company (environments, naming, report design standard, platform names, who may change live items) is set once in `org-profile.yaml`.
 
-> **Showcase edition.** This repository publishes the **documentation and structure** of the system: what each agent does, how they work together, and the parameters you set. Implementation files (skills, hooks, scripts) are not included.
+> **Portfolio showcase only.** This repository exists to showcase my work on a multi-agent system design. It is not a working product and is not intended for installation or reuse. It publishes only the documentation and structure of the system: what each agent does, how the agents work together, and which parameters an organisation would set. The implementation files (skills, hooks and scripts) are not included because they contain confidential company information.
 
 ## The agents
 
@@ -57,7 +57,7 @@ flowchart TB
 A plugin installs, updates and is removed as one unit, so each team only takes the agents it needs, each agent carries its own guardrails and hooks, and shared behaviour lives in a single charter instead of being copied.
 
 ## Getting started
-> In this showcase edition the plugin folders contain documentation only, so nothing can be installed yet. The steps below describe the intended flow for the full edition.
+> The plugin folders in this repository contain documentation only, so nothing can be installed from here. The steps below illustrate how an organisation would adopt the full system.
 
 1. Install the marketplace (Claude Code shown; Codex and Antigravity packaging are planned):
    ```
@@ -75,8 +75,7 @@ agent-plugin-kit/
 |- org-profile/                      template for your parameters
 |- plugins/<agent>/README.md         purpose, how it works, role, parameters
 |- assets/                           icons and banner (regenerate: powershell -File assets/make_icons.ps1)
-`- LICENSE                           MIT
 ```
 
-## Licence
-[MIT](LICENSE).
+## Rights
+All rights reserved. No licence is granted to copy, modify or redistribute this material. It is shared for viewing as part of a portfolio.

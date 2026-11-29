@@ -48,4 +48,4 @@ flowchart LR
 ## Where it fits
 Upstream of [`bi-agent`](../bi-agent); loaded by [`nlq-model`](../nlq-model) for production promotion; sits next to [`pipeline-de`](../pipeline-de) (which fills the warehouse).
 
-> **Showcase edition:** this folder documents the plugin and its structure; implementation files are not published.
+> **Documentation only:** this folder contains only this README. The skills, hooks, scripts and reference data are not published because they contain confidential company information.

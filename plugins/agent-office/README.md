@@ -42,4 +42,4 @@ Ordinary sessions add no tokens (hooks forward events without the model). Team f
 ## Structure
 `hooks/` event wiring, `agents/` desk agents, `commands/`, `app/` (page, relay, settings CLI, example runs; open-source 3D library bundled), `tests/`.
 
-> **Status:** early release. **Showcase edition:** this folder documents the plugin and its structure; implementation files are not published.
+> **Status:** early release. **Documentation only:** this folder contains only this README. The skills, hooks, scripts and reference data are not published because they contain confidential company information.

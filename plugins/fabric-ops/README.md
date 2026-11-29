@@ -42,4 +42,4 @@ Roles and permissions, stored procedures, functions, schemas, bulk loads from st
 ## Where it fits
 Between [`snowflake-de`](../snowflake-de) / [`pipeline-de`](../pipeline-de) and [`bi-agent`](../bi-agent). In the report-change workflow it handles the model-side changes the BI agent may not make.
 
-> **Showcase edition:** this folder documents the plugin and its structure; implementation files are not published.
+> **Documentation only:** this folder contains only this README. The skills, hooks, scripts and reference data are not published because they contain confidential company information.

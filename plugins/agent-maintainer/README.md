@@ -32,4 +32,4 @@ A small maintainer config file records the learnings store connection, the local
 ## Why it is separate
 Plugin changes are gated by the repo: only the maintainer changes the plugins. This keeps the shared rules reviewed and consistent.
 
-> **Showcase edition:** this folder documents the plugin and its structure; implementation files are not published.
+> **Documentation only:** this folder contains only this README. The skills, hooks, scripts and reference data are not published because they contain confidential company information.
